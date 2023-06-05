@@ -1,14 +1,14 @@
 ---
 Content Table  
-* [[Balance|[1.14.x]-Modpack-Developers#balance]]
-* [[DataPack|[1.14.x]-Modpack-Developers#datapack]]
-* * [[Distillation|[1.14.x]-Modpack-Developers#distillation]]
-* * [[Fluid Reservoirs|[1.14.x]-Modpack-Developers#fluid-reservoirs]]
-* [[CraftTweaker And Fluid-Formatting|[1.14.x]-Modpack-Developers#crafttweaker]]
-* * [[Distillation|[1.14.x]-Modpack-Developers#distillation-1]]
-* * [[Fluid Reservoirs|[1.14.x]-Modpack-Developers#fluid-reservoirs-1]]
-* * [[Lubricant|[1.14.x]-Modpack-Developers#lubricant]]
-* * [[FuelRegistry|[1.14.x]-Modpack-Developers#fuel-Registry]]
+* [[Balance|IP-2.0.0:-Modpack-Developers#balance]]
+* [[DataPack|IP-2.0.0:-Modpack-Developers#datapack]]
+* * [[Distillation|IP-2.0.0:-Modpack-Developers#distillation]]
+* * [[Fluid Reservoirs|IP-2.0.0:-Modpack-Developers#fluid-reservoirs]]
+* [[CraftTweaker And Fluid-Formatting|IP-2.0.0:-Modpack-Developers#crafttweaker]]
+* * [[Distillation|IP-2.0.0:-Modpack-Developers#distillation-1]]
+* * [[Fluid Reservoirs|IP-2.0.0:-Modpack-Developers#fluid-reservoirs-1]]
+* * [[Lubricant|IP-2.0.0:-Modpack-Developers#lubricant]]
+* * [[FuelRegistry|IP-2.0.0:-Modpack-Developers#fuel-Registry]]
 ---
 
 # Balance
