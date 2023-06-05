@@ -24,11 +24,11 @@ I dont give ETAs (Estimated Time of Arrival) simply because setting a date on wh
 # 1.18.2 FAQ
 First and foremost. ![Read the Fucking Manual](https://cdn.discordapp.com/emojis/499559424864681994.png)
 
-# Can't find reservoirs
+## Can't find reservoirs
 If you added IP to an existing world you need to go to an area that you have never been to!  
 __Reservoirs only generate in and around new chunks.__
 
-# Are reservoir still Chunk-Based?
+## Are reservoir still Chunk-Based?
 No, they're not anymore.  
 Similar to IE's Mineral Veins (but not in the same way) Reservoirs spawn with Ore-Generation and thus are not bound within a chunk and can span multiple-chunks.
 
