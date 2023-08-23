@@ -2,6 +2,7 @@
 - [General FAQ](#general-faq)
 - - [Port to new Version](#minecraft-xxxx)
 - - [Time until next Release](#when-comes-the-next-release)
+- - [Process chain Diagrams](#is-there-a-diagram-somewhere)
 - [1.18.2 FAQ](#1182-faq)
 - - [Can't find reservoirs](#cant-find-reservoirs)
 
@@ -19,7 +20,7 @@ Whenever i deem it ready for it to be released which specialy goes for Ports to 
 
 I dont give ETAs (Estimated Time of Arrival) simply because setting a date on when to release puts a ton of pressure on me, and forces me to release a possibly beyond unplayable version.
 
-## Are there an diagrams?
+## Is there a Diagram somewhere?
 Yes. There are Oil Processing Diagrams.
 
 [For 1.16.5](https://i.imgur.com/lAzdVJn)  
