@@ -24,7 +24,7 @@ I dont give ETAs (Estimated Time of Arrival) simply because setting a date on wh
 Yes. There are Oil Processing Diagrams.
 
 [For 1.16.5](https://i.imgur.com/lAzdVJn)  
-[For 1.18.2](https://i.imgur.com/UM4ffk5)
+[For 1.18.2/1.19.2](https://i.imgur.com/UM4ffk5)
 
 If there are big changes to the processing chain in later versions i'll create a new one and add a link to the diagram here.
 
