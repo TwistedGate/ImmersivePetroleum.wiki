@@ -6,3 +6,4 @@ Most of it is still a work in progress deal!
 
 # Currently Supported Version(s)
 **1.18.2**
+**1.19.2**
