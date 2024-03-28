@@ -21,10 +21,7 @@ Whenever i deem it ready for it to be released which specialy goes for Ports to 
 I dont give ETAs (Estimated Time of Arrival) simply because setting a date on when to release puts a ton of pressure on me, and forces me to release a possibly beyond unplayable version.
 
 ## Is there a Diagram somewhere?
-Yes. There are Oil Processing Diagrams.
-
-[For 1.16.5](https://i.imgur.com/lAzdVJn)  
-[For 1.18.2/1.19.2](https://i.imgur.com/UM4ffk5)
+Yes, there are: [Here](https://gist.github.com/TwistedGate/5d6970d297c6bb26b17460888dfb58fe).
 
 If there are big changes to the processing chain in later versions i'll create a new one and add a link to the diagram here.
 
