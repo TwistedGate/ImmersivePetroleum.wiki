@@ -23,7 +23,7 @@ I dont give ETAs (Estimated Time of Arrival) simply because setting a date on wh
 ## Is there a Diagram somewhere?
 Yes, there are: [Here](https://gist.github.com/TwistedGate/5d6970d297c6bb26b17460888dfb58fe).
 
-If there are big changes to the processing chain in later versions i'll create a new one and add a link to the diagram here.
+If there are big changes to the processing chain in later versions that gist will be updated.
 
 ---
 
