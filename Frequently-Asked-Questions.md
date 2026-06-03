@@ -27,7 +27,7 @@ If there are big changes to the processing chain in later versions that gist wil
 
 ---
 
-# Reservoir-FAQ (1.18.2 and Later)
+# Reservoir-FAQ (1.18.2 and Newer)
 First and foremost. ![Read the Fucking Manual](https://cdn.discordapp.com/emojis/499559424864681994.png)
 
 ## Can't find reservoirs
